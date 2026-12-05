@@ -1,95 +1,29 @@
 # Password Strength Analyzer
 
-A Python-based password security analyzer that evaluates password strength using multiple security criteria and provides recommendations for creating stronger passwords.
+My first Python repo is a small terminal project I built to practice regular expressions, functions, and unit tests. I wanted to see why a password gets a particular score and what changes when you try a second version.
 
-## Features
+## Try it
 
-- Password length analysis
-- Uppercase and lowercase character detection
-- Number detection
-- Special character detection
-- Common password detection
-- Repeated character detection
-- Sequential pattern detection
-- Password strength scoring
-- Security improvement suggestions
-- Unit testing with Python `unittest`
+With Python 3 installed, run this from the project folder:
 
-## Strength Levels
-
-| Score | Strength |
-|------:|----------|
-| 0–2 | Very Weak |
-| 3–4 | Weak |
-| 5–6 | Medium |
-| 7 | Strong |
-
-## Project Structure
-
-```text
-password_strength_analyzer/
-├── main.py
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── src/
-│   ├── __init__.py
-│   └── analyzer.py
-└── tests/
-    ├── __init__.py
-    └── test_analyzer.py
-```
-
-## How to Run
-
-Clone the repository:
-
-```bash
-git clone https://github.com/blanushka004/password_strength_analyzer.git
-cd password_strength_analyzer
-```
-
-Run the analyzer:
-
-```bash
+```sh
 python main.py
 ```
 
-## Run Tests
+To compare two practice passwords:
 
-```bash
+```sh
+python main.py --compare
+```
+
+The comparison shows both scores, which length and character checks changed, and any tips for the second password. Use made-up examples. The terminal normally hides what you type, and the script processes inputs locally without saving them.
+
+## How I scored it
+
+Length earns up to three points. Uppercase, lowercase, digits, and symbols each add one point. A short list of common passwords, repeated characters, and sequences such as four consecutive digits can lower the score. These rules give a rough learning exercise score.
+
+## Tests
+
+```sh
 python -m unittest discover tests
 ```
-
-All 5 tests currently pass.
-
-## Technologies
-
-- Python
-- Regular Expressions (`re`)
-- Unit Testing (`unittest`)
-- Git & GitHub
-
-## Example
-
-```text
-Enter a password to analyze: MySecure@Password123
-
-Score: 7/7
-Strength: Strong
-
-Security Checks:
-Length: PASS
-Uppercase: PASS
-Lowercase: PASS
-Numbers: PASS
-Special Characters: PASS
-```
-
-## Future Improvements
-
-- Password entropy calculation
-- Keyboard pattern detection
-- Graphical user interface
-- More advanced password security analysis
-- Expanded test coverage
